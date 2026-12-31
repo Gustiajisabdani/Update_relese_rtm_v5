@@ -1,6 +1,6 @@
 {
   "latest_version": "5.0.8",
-  "download_url": "https://github.com/Gustiajisabdani/Update_relese_rtm_v4/releases/download/V.5.0.8/RTM_RIP_5.0.8_Setup.exe",
+  "download_url": "https://github.com/Gustiajisabdani/Update_relese_rtm_v5/releases/download/RTM_5.0.8/RTM_RIP_5.0.8_Setup.exe",
   "release_notes": "Perubahan pada Proses rip 2x lebih cepat di L1800, perbaikan Wave ditether, dan perbaikan agar semua proses lebih ringan, penambahan fitur agar dapat mencetak Sublim lebih dari 1 halaman, penambahan kalibrasi manual x & y.",
   "is_mandatory": false,
   "sha256": "17988536a646c49d24dc5cb223597ae7beb763fe411dadc3c17362fe0ea6156e",
